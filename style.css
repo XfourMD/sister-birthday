@@ -5,6 +5,18 @@ body {
     margin: 0;
 }
 
+.birthday-page {
+    background-color: #0055A5;
+}
+
+.memory-page {
+    background-color: #C6A675;
+}
+
+.letter-page {
+    background-color: #F7F0E5;
+}
+
 .birthday {
     min-height: 100dvh;
     display: flex;
