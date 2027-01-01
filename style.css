@@ -227,3 +227,98 @@ h1 {
 .letter-link:hover {
     opacity: 0.7;
 }
+
+@media (max-width: 767px) {
+    .birthday {
+        gap: 20px;
+        padding: 24px;
+    }
+
+    .subtitle {
+        font-size: 12px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .envelope {
+        gap: 24px;
+    }
+
+    .envelope-body {
+        width: 280px;
+        max-width: 80vw;
+    }
+
+    .seal {
+        width: 36px;
+        height: 36px;
+        font-size: 22px;
+    }
+
+    .open-text {
+        font-size: 18px;
+        letter-spacing: 3px;
+    }
+
+    .signature {
+        font-size: 14px;
+    }
+
+    .memory {
+        gap: 20px;
+        padding: 24px 16px;
+    }
+
+    .memory-subtitle {
+        font-size: 12px;
+    }
+
+    .memory h1 {
+        font-size: 28px;
+    }
+
+    .memory-frame {
+        padding: 10px;
+    }
+
+    .memory-caption {
+        font-size: 12px;
+    }
+
+    .letter-link {
+        font-size: 16px;
+    }
+
+    .letter {
+        padding: 40px 24px;
+        gap: 24px;
+    }
+
+    .letter h1 {
+        font-size: 26px;
+    }
+
+    .letter-divider {
+        gap: 12px;
+    }
+
+    .letter-divider span:first-child,
+    .letter-divider span:last-child {
+        width: 80px;
+    }
+
+    .letter-heart {
+        font-size: 22px;
+    }
+
+    .letter-content {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .letter-signature {
+        font-size: 14px;
+    }
+}
