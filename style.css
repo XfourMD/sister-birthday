@@ -167,3 +167,63 @@ h1 {
     text-align: left;
     margin: 0;
 }
+
+.memory {
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+.memory-subtitle {
+    font-size: 16px;
+    color: #493B2F;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.memory h1 {
+    font-size: 36px;
+    font-weight: 600;
+    color: #493B2F;
+    margin: 0;
+}
+
+.memory-frame {
+    width: 800px;
+    max-width: 100%;
+    background-color: #FFF8EE;
+    padding: 16px;
+    border-radius: 5px;
+    box-sizing: border-box;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.memory-video {
+    display: block;
+    width: 100%;
+    border-radius: 3px;
+}
+
+.memory-caption {
+    font-size: 16px;
+    color: #493B2F;
+    font-style: italic;
+    margin: 20px 0 4px;
+}
+
+.letter-link {
+    color: #493B2F;
+    font-size: 18px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+.letter-link:hover {
+    opacity: 0.7;
+}
